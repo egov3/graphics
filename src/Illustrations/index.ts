@@ -12,6 +12,7 @@ import { NotificationsIllustration } from "./Notifications";
 import { PlayStoreIllustration } from "./PlayStore";
 import { PlayStoreIconIllustration } from "./PlayStoreIcon";
 import { QRIllustration } from "./QR";
+import { RegistrationErrorIllustration } from "./RegistrationError";
 import { RegistrationSuccessIllustration } from "./RegistrationSuccess";
 import { ServerErrorIllustration } from "./ServerError";
 import { ServerTechnicalWorksIllustration } from "./ServerTechnicalWorks";
@@ -34,6 +35,7 @@ const Illustrations = {
   InternetNotAvailableIllustration,
   LanguageGraphicsIllustration,
   NotificationsIllustration,
+  RegistrationErrorIllustration,
   RegistrationSuccessIllustration,
   ServerErrorIllustration,
   ServerTechnicalWorksIllustration,
