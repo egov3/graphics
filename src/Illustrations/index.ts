@@ -5,6 +5,7 @@ import { AppStoreIconIllustration } from "./AppStoreIcon";
 import { AttentionIllustration } from "./Attention";
 import { DocIllustration } from "./Doc";
 import { DocDeletedIllustration } from "./DocDeleted";
+import { EgovBusinessQrIllustration } from "./EgovBusinessQr";
 import { EgovInfoIcon } from "./EgovInfoIcon";
 import { FaceIdIllustration } from "./FaceId";
 import { InternetNotAvailableIllustration } from "./InternetNotAvailable";
@@ -58,6 +59,7 @@ const Illustrations = {
   PlayStoreIconIllustration,
   AndroidDownloadQrIllustration,
   AppleDownloadQrIllustration,
+  EgovBusinessQrIllustration,
 };
 
 export default Illustrations;
