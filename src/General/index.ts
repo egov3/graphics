@@ -105,6 +105,7 @@ import { EarthIcon } from "./Earth";
 import { EarthFilledIcon } from "./EarthFilled";
 import { EditIcon } from "./Edit";
 import { EditFilledIcon } from "./EditFilled";
+import { EditListIcon } from "./EditList";
 import { EditNoteIcon } from "./EditNote";
 import { EducationIcon } from "./Education";
 import { EducationFilledIcon } from "./EducationFilled";
@@ -430,6 +431,7 @@ const General = {
   EarthFilledIcon,
   EditIcon,
   EditFilledIcon,
+  EditListIcon,
   EditNoteIcon,
   EducationIcon,
   EducationFilledIcon,
