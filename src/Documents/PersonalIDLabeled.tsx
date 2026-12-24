@@ -8,13 +8,12 @@ export const PersonalIDLabeledIllustration = (
     {...props}
   >
     <svg
-      x="4.3786"
-      y="19.2087"
-      width="70.8254"
-      height="37.98"
+      x="16.777"
+      y="73.6"
+      width="271.373"
+      height="145.523"
       viewBox="0 0 638.92 339.25"
       preserveAspectRatio="none"
-      transform="scale(3.8315789474)"
     >
       {/* ЖСН/ИИН */}
       <path
