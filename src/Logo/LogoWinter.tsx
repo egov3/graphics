@@ -1,12 +1,12 @@
 import type React from "react";
 
-export const LogoWinter = (props: React.SVGProps<SVGSVGElement>) => (
+export const LogoWinterIcon = (props: React.SVGProps<SVGSVGElement>) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     width="69"
     height="32"
     viewBox="0 0 69 32"
-    data-testid="LogoWinter"
+    data-testid="LogoWinterIcon"
     {...props}
     fill="none"
   >
