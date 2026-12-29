@@ -32,6 +32,7 @@ import { InstagramIcon } from "./Instagram";
 import { InternetIcon } from "./Internet";
 import { KaspiIcon } from "./Kaspi";
 import { KGKIcon } from "./KGK";
+import { LogoWinterIcon } from "./LogoWinter";
 import { MastercardIcon } from "./Mastercard";
 import { OpenGovIcon } from "./OpenGov";
 import { PSCIcon } from "./PSC";
@@ -70,6 +71,7 @@ const Logo = {
   EPIRIcon,
   EgovIcon,
   EgovColoredIcon,
+  LogoWinterIcon,
   EgovMobileIcon,
   EnbekIcon,
   EnisIcon,
